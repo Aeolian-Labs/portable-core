@@ -1,0 +1,14 @@
+{
+  "core_version": "0.1.0",
+  "sealed_at": "2026-12-28T15:09:56+00:00",
+  "files": {
+    "core.json": {
+      "chars": 1554,
+      "sha256": "4127aca7b5bc3110e70ea4ee35d9249c68d9cee74cbbe797cbdbb13c1a703141"
+    },
+    "context/persona.md": {
+      "chars": 1207,
+      "sha256": "4efc38f6874399f81f330907688a82e9885aff57eb75a517c1cf880afd005b8e"
+    }
+  }
+}
